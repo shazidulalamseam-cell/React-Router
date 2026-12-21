@@ -1,12 +1,28 @@
-export default function Hero() {
+import { useContext } from "react";
+import { AppContext } from "../Context/AppContext";
+import ThemeButton from "./ThemeButton";
+
+export default function Hero({ 
+}) {
+
+    const {title} = useContext(AppContext)
+    
+    
+
+
+
    return (
-      <section aria-labelledby="hero-product-title" className="relative isolate overflow-hidden bg-white px-4 pt-16 md:px-8 md:pt-24 dark:bg-neutral-950">
+
+      <>
+      <section aria-labelledby="hero-product-title" className="relative isolate overflow-hidden  px-4 pt-16 md:px-8 md:pt-24 dark:bg-neutral-950 ">
          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
             <div className="absolute inset-0 bg-[linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)] [mask-image:radial-gradient(70%_80%_at_top,black_20%,transparent_100%)] bg-[size:40px_40px] text-neutral-950 opacity-5 dark:text-neutral-50 dark:opacity-10"></div>
          </div>
          <div className="mx-auto max-w-7xl text-center">
-            <a href="#" className="group inline-flex max-w-full items-center gap-2 rounded-full bg-white py-1 pr-3 pl-1 text-xs font-medium text-neutral-950 shadow-xs ring-1 ring-neutral-950/10 transition-shadow duration-150 hover:ring-neutral-950/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 motion-reduce:transition-none dark:bg-neutral-900 dark:text-neutral-50 dark:ring-neutral-800 dark:hover:ring-neutral-700 dark:focus-visible:outline-zinc-50"><span className="shrink-0 rounded-full bg-zinc-950 px-2 py-0.5 text-white dark:bg-zinc-50 dark:text-zinc-950">New</span><span className="truncate">Shared inboxes for every team</span><svg className="size-3.5 shrink-0 text-neutral-600 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none dark:text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
-            <h1 id="hero-product-title" className="mx-auto mt-6 max-w-4xl text-4xl leading-[1.05] font-semibold tracking-tighter text-balance text-neutral-950 sm:text-5xl lg:text-6xl xl:text-7xl dark:text-neutral-50">Answer every customer from one calm inbox</h1>
+            <a href="#" className="group inline-flex max-w-full items-center gap-2 rounded-full  py-1 pr-3 pl-1 text-xs font-medium text-neutral-950 shadow-xs ring-1 ring-neutral-950/10 transition-shadow duration-150 hover:ring-neutral-950/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 motion-reduce:transition-none dark:bg-neutral-900 dark:text-neutral-50 dark:ring-neutral-800 dark:hover:ring-neutral-700 dark:focus-visible:outline-zinc-50"><span className="shrink-0 rounded-full bg-zinc-950 px-2 py-0.5 text-white dark:bg-zinc-50 dark:text-zinc-950">New</span><span className="truncate">Shared inboxes for every team</span><svg className="size-3.5 shrink-0 text-neutral-600 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none dark:text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+            <h1 id="hero-product-title" className="mx-auto mt-6 max-w-4xl text-4xl leading-[1.05] font-semibold tracking-tighter text-balance text-neutral-950 sm:text-5xl lg:text-6xl xl:text-7xl dark:text-neutral-50">
+            {title}
+            </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg/7 text-pretty text-neutral-600 dark:text-neutral-400">Halcyon brings email, chat and WhatsApp into one queue, sends each conversation to the right person, and tells you before a reply runs late.</p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center">
                <a href="#" className="group inline-flex h-11 cursor-pointer items-center justify-center gap-2 rounded-lg bg-zinc-950 px-5 text-[15px] font-medium whitespace-nowrap text-white shadow-xs transition-colors duration-150 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 active:translate-y-px disabled:cursor-not-allowed dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200 dark:focus-visible:outline-zinc-50">Start free trial<svg className="size-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
@@ -88,5 +104,7 @@ export default function Hero() {
             </div>
          </div>
       </section>
+     
+      </>
    );
 }

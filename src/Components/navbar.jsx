@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router";
+import ThemeButton from "./ThemeButton";
 
 export default function Navbar() {
    const [open, setOpen] = useState(false);
@@ -50,6 +51,7 @@ export default function Navbar() {
    const dialog = open ? { role: "dialog", "aria-modal": "true", "aria-label": "Menu" } : {};
 
    return (
+      <>
       <header className="relative border-b border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950">
          <nav id="nav-simple" aria-label="Main" onKeyDown={onKeyDown}>
             <div className="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 md:px-8">
@@ -75,5 +77,7 @@ export default function Navbar() {
             <div id="nav-simple-scrim" hidden={!open} onClick={() => setOpen(false)} className="fixed inset-0 z-40 bg-neutral-950/40 backdrop-blur-xs lg:hidden"></div>
          </nav>
       </header>
+       <ThemeButton/>
+      </>
    );
 }
